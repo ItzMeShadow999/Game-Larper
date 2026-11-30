@@ -28,7 +28,7 @@
   <img src="https://img.shields.io/badge/Backlog-infinite-E61919?style=flat-square&labelColor=0A0A0A" alt="Backlog: infinite">
 </p>
 
-<a href="https://github.com/ItzMeShadow999/Game-Larper/releases/latest"><img src="https://img.shields.io/badge/Download-GameLarper.exe-E61919?style=for-the-badge&labelColor=0A0A0A" alt="Download GameLarper.exe"></a>
+<a href="https://github.com/ItzMeShadow999/Game-Larper/releases/download/v1.2.0/GameLarper.exe"><img src="https://img.shields.io/badge/Download-GameLarper.exe-E61919?style=for-the-badge&labelColor=0A0A0A" alt="Download GameLarper.exe"></a>
 
 *Ten thousand+ games. One PC.*
 
